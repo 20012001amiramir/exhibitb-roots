@@ -64,6 +64,7 @@ Newest first. Every file is signed and carries the previous day's root.
 <!-- roots-table:start -->
 | Date | Receipts | Seq | Root (sha256, first 16) | File |
 |---|---|---|---|---|
+| 2026-12-27 | 99 | 9847–9945 | `a40a5339e31e1660` | [2026-12-27.json](roots/2026-12-27.json) |
 | 2026-12-26 | 99 | 9748–9846 | `1a6a1e9d33f55f39` | [2026-12-26.json](roots/2026-12-26.json) |
 | 2026-12-25 | 99 | 9649–9747 | `099af427f15d755b` | [2026-12-25.json](roots/2026-12-25.json) |
 | 2026-12-24 | 99 | 9550–9648 | `13ef735f4e74634f` | [2026-12-24.json](roots/2026-12-24.json) |
@@ -93,6 +94,5 @@ Newest first. Every file is signed and carries the previous day's root.
 | 2026-11-30 | 99 | 7174–7272 | `d8926e3f51a7a826` | [2026-11-30.json](roots/2026-11-30.json) |
 | 2026-11-29 | 99 | 7075–7173 | `1e49585944668d69` | [2026-11-29.json](roots/2026-11-29.json) |
 | 2026-11-28 | 99 | 6976–7074 | `44963cf1de884da9` | [2026-11-28.json](roots/2026-11-28.json) |
-| 2026-11-27 | 99 | 6877–6975 | `5273303bddab60c1` | [2026-11-27.json](roots/2026-11-27.json) |
-| … | | | | 85 older file(s) in `roots/` |
+| … | | | | 86 older file(s) in `roots/` |
 <!-- roots-table:end -->
